@@ -1,0 +1,16 @@
+
+mkdir ~/repos/hello-repo
+cd ~/repos/hello-repo
+
+git init
+
+echo "hola!" > hello.md
+
+git add hello.md
+git commit -m "hola!"
+
+
+git remote add origin https://github.com/averygillespie/hello-repo.git
+
+
+git push -u origin main
